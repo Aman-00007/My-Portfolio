@@ -10,7 +10,12 @@ import {
   CheckCircle2, 
   QrCode, 
   ArrowUpRight,
-  Bot
+  Bot,
+  Lock,
+  Video,
+  BrainCircuit,
+  GraduationCap,
+  ShieldCheck
 } from "lucide-react";
 
 function GithubIcon({ className = "w-4 h-4" }) {
@@ -23,25 +28,69 @@ function GithubIcon({ className = "w-4 h-4" }) {
 
 const flagshipProjects = [
   {
-    id: "sphere",
-    badge: "🏆 Flagship FinTech Architecture",
-    badgeColor: "text-emerald-400 bg-emerald-500/10 border-emerald-500/20",
-    borderGlow: "border-emerald-500/20 hover:border-emerald-500/40",
-    title: "Sphere — Unified Bank & Loan Management Platform",
-    tagline: "Multi-Bank Aggregation, Credit Health Scoring & Automated Loan Eligibility Engine",
-    description: "A production-grade FinTech ecosystem featuring multi-bank account aggregation (SBI, HDFC, BOI, PNB, CBI, ICICI, Axis) and automated loan eligibility scoring. Features direct multi-step loan applications with drag-and-drop document uploads, live credit health & DTI analyzers, interactive Payoff Accelerators, and dual role-based access.",
-    keyIntegrationsTitle: "Key Architecture & Integrations:",
-    keyIntegrations: "Integrated with Setu Account Aggregator in a testing sandbox to demonstrate multi-bank consent-driven data retrieval and automated financial verification. Includes an admin query engine with simulated SMS/Email alert logs.",
+    id: "intervia",
+    badge: "🧪 AI Interview Infrastructure",
+    badgeColor: "text-cyan-400 bg-cyan-500/10 border-cyan-500/20",
+    borderGlow: "border-cyan-500/20 hover:border-cyan-500/40",
+    title: "Intervia — AI Technical Interview Platform",
+    tagline: "Live Proctored Workspace, WebRTC Video Rail & Tamper-Evident Audit Trail",
+    description: "An AI interview platform where candidates code in a live proctored workspace. Built the workspace itself: a Monaco editor with clipboard lockdown and anti-cheat signals, a WebRTC video rail, cross-tab audit sync, and an offline recovery engine that keeps an interview intact through disconnects.",
+    keyIntegrationsTitle: "Key Architecture & Integrity:",
+    keyIntegrations: "Implemented an HMAC-SHA256 tamper-evident log chain together with its verifier, so every proctoring event can be checked for tampering after the session ends.",
     highlights: [
-      "Consent-driven multi-bank data aggregation across 7 major financial institutions",
-      "Dynamic Debt-to-Income (DTI) ratio calculator & automated loan eligibility scoring",
-      "Interactive Payoff Accelerators with dynamic principal/interest amortization schedules",
-      "Dual Role-Based Access Control (Borrower vs Admin) with simulated SMS & Email audit alerts"
+      "Monaco editor with clipboard lockdown and anti-cheat",
+      "WebRTC video rail with cross-tab audit sync",
+      "HMAC-SHA256 tamper-evident log chain plus verifier",
+      "Offline session recovery that survives disconnects"
     ],
-    stack: ["React (Vite)", "Node.js", "Express.js", "PostgreSQL", "Setu AA Sandbox", "REST APIs"],
-    githubUrl: "https://github.com/Aman-00007/Sphere",
-    icon: <Globe className="w-10 h-10 text-emerald-400" />,
-    previewType: "sphere"
+    stack: ["React", "TypeScript", "FastAPI", "PostgreSQL", "NVIDIA Nemotron"],
+    githubUrl: "https://github.com/Aman-00007/Intervia",
+    icon: <ShieldCheck className="w-10 h-10 text-cyan-400" />,
+    previewType: "intervia",
+    previewTitle: "intervia-proctor:v1.8"
+  },
+  {
+    id: "glassbox",
+    badge: "🔬 LLM Interpretability",
+    badgeColor: "text-violet-400 bg-violet-500/10 border-violet-500/20",
+    borderGlow: "border-violet-500/20 hover:border-violet-500/40",
+    title: "Glass Box — LLM Hallucination Detection",
+    tagline: "Reading a Local Model's Internals to Report a Hallucination Probability",
+    description: "A Python tool that inspects a local causal language model, reading its next-token distributions and hidden states, and reports a hallucination probability only when a compatible calibrated probe is loaded.",
+    keyIntegrationsTitle: "Key Method & Evaluation:",
+    keyIntegrations: "Evaluated detection on HaluEval and TruthfulQA against text baselines, with explicit caveats that keep token probability separate from factual confidence.",
+    highlights: [
+      "Next-token distribution and hidden-state readout",
+      "No probability is shown unless a calibrated probe is loaded",
+      "Benchmarked on HaluEval and TruthfulQA against text baselines",
+      "Caveats that separate token probability from factual confidence"
+    ],
+    stack: ["Python", "PyTorch", "Qwen2.5-0.5B-Instruct", "HaluEval", "TruthfulQA"],
+    githubUrl: "https://github.com/Aman-00007/LLM-hallucination-detection",
+    icon: <BrainCircuit className="w-10 h-10 text-violet-400" />,
+    previewType: "glassbox",
+    previewTitle: "glassbox-probe:v0.9"
+  },
+  {
+    id: "uninexus",
+    badge: "🎓 Campus Community Network",
+    badgeColor: "text-indigo-400 bg-indigo-500/10 border-indigo-500/20",
+    borderGlow: "border-indigo-500/20 hover:border-indigo-500/40",
+    title: "UniNexus — Centralized Campus Platform",
+    tagline: "Clubs, Events and Student Communities in One Place",
+    description: "A centralized platform for campus clubs, events and student communities. Developed the modular backend APIs and the structured feeds that carry club and event data through the app, with personalized AI recommendations in progress.",
+    keyIntegrationsTitle: "Key Architecture & Integrations:",
+    keyIntegrations: "Modular MVC backend with structured feed endpoints, so clubs, events and community posts are read in one consistent shape across the platform.",
+    highlights: [
+      "Modular backend APIs and structured feeds",
+      "Club, event and community organization in one place",
+      "Personalized AI recommendations in progress"
+    ],
+    stack: ["MERN Stack", "React.js", "Node.js", "Express.js", "MongoDB", "AI Feed"],
+    githubUrl: "https://github.com/Aman-00007/UniNexus",
+    icon: <GraduationCap className="w-10 h-10 text-indigo-400" />,
+    previewType: "uninexus",
+    previewTitle: "uninexus-campus:v1.2"
   },
   {
     id: "cineverse",
@@ -62,20 +111,21 @@ const flagshipProjects = [
     stack: ["React 18 (Vite)", "Node.js", "Express.js", "PostgreSQL", "Sequelize ORM", "Gemini AI", "JWT & RBAC"],
     githubUrl: "https://github.com/Aman-00007/Movie-Ticket-web-app",
     icon: <Film className="w-10 h-10 text-rose-400" />,
-    previewType: "cineverse"
+    previewType: "cineverse",
+    previewTitle: "cineverse-multiplex:2026"
   }
 ];
 
 const otherProjects = [
   {
-    title: "UniNexus",
-    subtitle: "Centralized Campus Platform",
-    category: "Campus Community Network",
-    description: "Collaborated on a centralized platform for campus clubs, events, and student communities. Developed modular backend APIs, structured feeds, and working on personalized AI recommendations.",
-    stack: ["MERN Stack", "React.js", "Node.js", "Express.js", "MongoDB", "AI Feed"],
-    githubUrl: "https://github.com/Aman-00007/UniNexus",
-    icon: <Layers className="w-8 h-8 text-indigo-400" />,
-    badgeColor: "text-indigo-400 bg-indigo-500/10 border-indigo-500/20"
+    title: "Sphere",
+    subtitle: "Unified Bank & Loan Management Platform",
+    category: "Flagship FinTech Architecture",
+    description: "Multi-bank account aggregation (SBI, HDFC, BOI, PNB, CBI, ICICI, Axis) with automated loan eligibility scoring, live credit health and DTI analyzers, drag-and-drop document uploads, interactive Payoff Accelerators, and dual borrower/admin access. Setu Account Aggregator runs in a testing sandbox for consent-driven data retrieval.",
+    stack: ["React (Vite)", "Node.js", "Express.js", "PostgreSQL", "Setu AA Sandbox", "REST APIs"],
+    githubUrl: "https://github.com/Aman-00007/Sphere",
+    icon: <Globe className="w-8 h-8 text-emerald-400" />,
+    badgeColor: "text-emerald-400 bg-emerald-500/10 border-emerald-500/20"
   },
   {
     title: "YatraMitra",
@@ -119,7 +169,7 @@ export default function Projects() {
           <h2 className="text-3xl md:text-5xl font-bold mb-4">Featured Work & Projects</h2>
           <div className="w-24 h-1.5 bg-gradient-to-r from-primary via-indigo-500 to-rose-500 rounded-full mb-4" />
           <p className="text-muted-foreground text-lg max-w-2xl">
-            Production-grade full-stack platforms, FinTech aggregators, AI-powered entertainment systems, and distributed architectures.
+            A proctored AI interview workspace, LLM interpretability tooling, campus infrastructure, and AI-powered entertainment systems, all built end to end.
           </p>
         </motion.div>
 
@@ -238,56 +288,146 @@ export default function Projects() {
                         <div className="w-3 h-3 rounded-full bg-emerald-500/80" />
                       </div>
                       <span className="text-xs font-mono text-muted-foreground/80">
-                        {project.id === "sphere" ? "sphere-fintech-os:v2.4" : "cineverse-multiplex:2026"}
+                        {project.previewTitle}
                       </span>
                     </div>
 
-                    {/* Sphere UI Preview */}
-                    {project.previewType === "sphere" && (
+                    {/* Intervia UI Preview */}
+                    {project.previewType === "intervia" && (
                       <div className="space-y-4">
-                        {/* Multi-bank sync bar */}
                         <div className="p-3.5 rounded-xl bg-card/60 border border-border/50">
                           <div className="flex items-center justify-between mb-2">
-                            <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Connected Banking APIs</span>
+                            <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Session Integrity</span>
                             <span className="flex items-center gap-1.5 text-[11px] text-emerald-400 font-semibold">
-                              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /> Live Aggregator
+                              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /> Chain Verified
                             </span>
                           </div>
-                          <div className="grid grid-cols-4 gap-2 text-center text-xs font-semibold">
-                            <div className="p-2 rounded-lg bg-secondary/80 border border-border/40 text-foreground">SBI</div>
-                            <div className="p-2 rounded-lg bg-secondary/80 border border-border/40 text-foreground">HDFC</div>
-                            <div className="p-2 rounded-lg bg-secondary/80 border border-border/40 text-foreground">ICICI</div>
-                            <div className="p-2 rounded-lg bg-secondary/80 border border-border/40 text-foreground">Axis</div>
+                          <div className="grid grid-cols-2 gap-2 text-center text-xs font-semibold">
+                            <div className="p-2 rounded-lg bg-secondary/80 border border-border/40 text-foreground">HMAC-SHA256</div>
+                            <div className="p-2 rounded-lg bg-secondary/80 border border-border/40 text-foreground">Cross-tab sync</div>
                           </div>
                         </div>
 
-                        {/* Credit health & DTI gauge */}
-                        <div className="grid grid-cols-2 gap-3">
-                          <div className="p-3.5 rounded-xl bg-card/60 border border-border/50 flex flex-col justify-between">
-                            <span className="text-[11px] font-medium text-muted-foreground">Credit Health</span>
-                            <div className="my-1.5">
-                              <span className="text-2xl font-black text-emerald-400">785</span>
-                              <span className="text-xs text-muted-foreground"> / 900</span>
+                        <div className="grid grid-cols-3 gap-2">
+                          <div className="col-span-2 p-3 rounded-xl bg-card/60 border border-border/50">
+                            <div className="flex items-center justify-between text-[10px] font-mono text-muted-foreground mb-2">
+                              <span>solution.ts</span>
+                              <span className="text-cyan-400">Monaco</span>
                             </div>
-                            <span className="text-[10px] font-semibold text-emerald-400 uppercase tracking-wide">Excellent Tier</span>
+                            <div className="space-y-1.5">
+                              {[72, 88, 54, 78, 42].map((w, i) => (
+                                <div key={i} className="h-1.5 rounded-full bg-secondary/90" style={{ width: `${w}%` }} />
+                              ))}
+                            </div>
+                            <div className="mt-2 flex items-center gap-1.5 text-[10px] text-muted-foreground">
+                              <Lock className="w-3 h-3 text-cyan-400" /> Clipboard locked
+                            </div>
                           </div>
 
-                          <div className="p-3.5 rounded-xl bg-card/60 border border-border/50 flex flex-col justify-between">
-                            <span className="text-[11px] font-medium text-muted-foreground">DTI Score</span>
-                            <div className="my-1.5">
-                              <span className="text-2xl font-black text-indigo-400">28.4%</span>
+                          <div className="space-y-2">
+                            <div className="p-2 rounded-xl bg-secondary/80 border border-border/50 text-center">
+                              <Video className="w-4 h-4 text-cyan-400 mx-auto mb-1" />
+                              <span className="text-[9px] font-semibold text-muted-foreground">Interviewer</span>
                             </div>
-                            <span className="text-[10px] font-semibold text-indigo-400 uppercase tracking-wide">Low Risk Ratio</span>
+                            <div className="p-2 rounded-xl bg-secondary/80 border border-border/50 text-center">
+                              <Video className="w-4 h-4 text-cyan-400 mx-auto mb-1" />
+                              <span className="text-[9px] font-semibold text-muted-foreground">Candidate</span>
+                            </div>
                           </div>
                         </div>
 
-                        {/* Setu AA Sandbox Verified Banner */}
-                        <div className="p-3.5 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-between text-xs">
-                          <div className="flex items-center gap-2 text-emerald-400 font-semibold">
+                        <div className="p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-between text-xs">
+                          <span className="flex items-center gap-2 text-emerald-400 font-semibold">
                             <CheckCircle2 className="w-4 h-4" />
-                            <span>Setu AA Consent Verified</span>
+                            <span>Session recovered</span>
+                          </span>
+                          <span className="text-[10px] text-muted-foreground font-mono">offline-safe</span>
+                        </div>
+                      </div>
+                    )}
+
+                    {/* Glass Box UI Preview */}
+                    {project.previewType === "glassbox" && (
+                      <div className="space-y-4">
+                        <div className="p-3.5 rounded-xl bg-card/60 border border-border/50">
+                          <div className="flex items-center justify-between mb-2">
+                            <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Hallucination Probability</span>
+                            <span className="flex items-center gap-1.5 text-[11px] text-violet-300 font-semibold">
+                              <span className="w-2 h-2 rounded-full bg-violet-400 animate-pulse" /> Probe Loaded
+                            </span>
                           </div>
-                          <span className="text-[10px] text-muted-foreground font-mono">Sandbox OK</span>
+                          <div className="flex items-end gap-2">
+                            <span className="text-3xl font-black text-violet-300">0.72</span>
+                            <span className="text-xs text-muted-foreground mb-1">calibrated</span>
+                          </div>
+                          <div className="mt-2 h-2 rounded-full bg-secondary/90 overflow-hidden">
+                            <div className="h-full w-[72%] rounded-full bg-gradient-to-r from-violet-500 to-fuchsia-400" />
+                          </div>
+                        </div>
+
+                        <div className="grid grid-cols-2 gap-2 text-xs">
+                          <div className="p-3 rounded-xl bg-card/60 border border-border/50">
+                            <span className="text-[10px] font-semibold text-muted-foreground uppercase tracking-wide">Hidden states</span>
+                            <div className="mt-2 flex items-end gap-1 h-8">
+                              {[40, 65, 30, 80, 55, 72, 48].map((h, i) => (
+                                <div key={i} className="w-2 rounded-sm bg-violet-500/60" style={{ height: `${h}%` }} />
+                              ))}
+                            </div>
+                          </div>
+                          <div className="p-3 rounded-xl bg-card/60 border border-border/50">
+                            <span className="text-[10px] font-semibold text-muted-foreground uppercase tracking-wide">Next-token</span>
+                            <div className="mt-2 space-y-1.5">
+                              {[80, 55, 34].map((w, i) => (
+                                <div key={i} className="h-1.5 rounded-full bg-secondary/90" style={{ width: `${w}%` }} />
+                              ))}
+                            </div>
+                          </div>
+                        </div>
+
+                        <div className="grid grid-cols-2 gap-2 text-xs">
+                          <div className="p-3 rounded-xl bg-violet-500/10 border border-violet-500/20 text-center font-semibold text-violet-300 text-[11px]">HaluEval</div>
+                          <div className="p-3 rounded-xl bg-secondary/80 border border-border/50 text-center font-semibold text-foreground text-[11px]">TruthfulQA</div>
+                        </div>
+                      </div>
+                    )}
+
+                    {/* UniNexus UI Preview */}
+                    {project.previewType === "uninexus" && (
+                      <div className="space-y-4">
+                        <div className="p-3.5 rounded-xl bg-card/60 border border-border/50">
+                          <div className="flex items-center justify-between mb-2">
+                            <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">Clubs & Communities</span>
+                            <span className="flex items-center gap-1.5 text-[11px] text-indigo-300 font-semibold">
+                              <span className="w-2 h-2 rounded-full bg-indigo-400 animate-pulse" /> Live feed
+                            </span>
+                          </div>
+                          <div className="flex flex-wrap gap-2 text-[11px] font-semibold">
+                            {["Coding Club", "Robotics", "Dance", "Quiz"].map((club) => (
+                              <span key={club} className="px-2.5 py-1 rounded-lg bg-secondary/80 border border-border/40 text-foreground">
+                                {club}
+                              </span>
+                            ))}
+                          </div>
+                        </div>
+
+                        <div className="p-3 rounded-xl bg-card/60 border border-border/50 space-y-2.5">
+                          {["Coding Club posted an event", "Robotics workshop added to the feed"].map((line, i) => (
+                            <div key={i} className="flex items-start gap-2">
+                              <div className="w-6 h-6 rounded-full bg-indigo-500/20 border border-indigo-500/30 shrink-0" />
+                              <div className="flex-1">
+                                <div className="h-1.5 w-2/3 rounded-full bg-secondary/90 mb-1.5" />
+                                <span className="text-[10px] text-muted-foreground">{line}</span>
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+
+                        <div className="p-3 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-between text-xs">
+                          <span className="flex items-center gap-2 text-indigo-300 font-semibold">
+                            <Sparkles className="w-4 h-4" />
+                            <span>AI recommendations</span>
+                          </span>
+                          <span className="text-[10px] text-muted-foreground font-mono">in progress</span>
                         </div>
                       </div>
                     )}
@@ -367,7 +507,7 @@ export default function Projects() {
         <div className="pt-8 mb-10">
           <h3 className="text-2xl md:text-3xl font-bold mb-2">More Engineering Projects</h3>
           <p className="text-muted-foreground text-sm">
-            Scalable backend architectures, campus community networks, and IoT machine learning pipelines.
+            A FinTech aggregation platform, a travel booking system, and an IoT healthcare pipeline.
           </p>
         </div>
 

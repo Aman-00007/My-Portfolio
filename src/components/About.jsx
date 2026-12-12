@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Code2, Trophy, Heart, Award, GraduationCap } from "lucide-react";
+import { Code2, Trophy, Heart, Award, GraduationCap, Briefcase } from "lucide-react";
 
 export default function About() {
   const containerVariants = {
@@ -53,6 +53,9 @@ export default function About() {
               Skilled in <strong className="text-foreground font-semibold">MERN and PERN stack development</strong>, REST APIs, backend engineering, and Data Structures & Algorithms. Experienced with React.js, Node.js, Express.js, MongoDB, PostgreSQL, and Python, driven by a passion for scalable software engineering and system design.
             </motion.p>
             <motion.p variants={itemVariants}>
+              I currently work as a <strong className="text-foreground font-semibold">Full-Stack Developer Intern at Budding Mariners</strong>, maintaining and extending a large portal with separate admin and student sides.
+            </motion.p>
+            <motion.p variants={itemVariants}>
               Beyond development, I actively drive campus leadership initiatives as an <strong className="text-foreground font-semibold">Event Head for Infotsav</strong> at ABV-IIITM Gwalior, managing technical and cultural events with cross-functional student teams and volunteers.
             </motion.p>
 
@@ -77,6 +80,21 @@ export default function About() {
             viewport={{ once: true, margin: "-100px" }}
             className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4"
           >
+            <motion.div variants={itemVariants} className="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:border-cyan-500/50 transition-colors sm:col-span-2">
+              <div className="flex items-center gap-3">
+                <div className="p-3 bg-cyan-500/10 rounded-xl text-cyan-400">
+                  <Briefcase size={22} />
+                </div>
+                <div>
+                  <h3 className="font-bold text-foreground text-base">Experience</h3>
+                  <p className="text-xs text-cyan-400 font-semibold">Full-Stack Developer Intern · Nov 2026 – Present</p>
+                </div>
+              </div>
+              <p className="text-xs text-muted-foreground leading-relaxed">
+                <span className="text-foreground font-semibold">Budding Mariners.</span> Maintaining and extending a large portal with separate admin and student sides: building new features, fixing bugs, and handling day-to-day system management. React frontend on Vercel, Node backend on Render, MongoDB for data.
+              </p>
+            </motion.div>
+
             <motion.div variants={itemVariants} className="glass-panel p-6 rounded-2xl flex flex-col gap-3 hover:border-primary/50 transition-colors">
               <div className="flex items-center gap-3">
                 <div className="p-3 bg-primary/10 rounded-xl text-primary">
