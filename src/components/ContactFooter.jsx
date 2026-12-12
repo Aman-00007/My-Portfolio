@@ -57,7 +57,7 @@ export default function ContactFooter() {
             transition={{ duration: 0.6 }}
             className="glass-panel p-8 rounded-3xl"
           >
-            <form action="https://formsubmit.co/itzamanrawat123@gmail.com" method="POST" className="flex flex-col gap-5">
+            <form action="https://formsubmit.co/9f1063d27f6fee68c12369261b899101" method="POST" className="flex flex-col gap-5">
               {/* FormSubmit Configuration */}
               <input type="hidden" name="_subject" value="New message from your portfolio!" />
               <input type="hidden" name="_captcha" value="true" />
