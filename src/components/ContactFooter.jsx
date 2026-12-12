@@ -60,7 +60,16 @@ export default function ContactFooter() {
             <form action="https://formsubmit.co/itzamanrawat123@gmail.com" method="POST" className="flex flex-col gap-5">
               {/* FormSubmit Configuration */}
               <input type="hidden" name="_subject" value="New message from your portfolio!" />
-              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" name="_captcha" value="true" />
+              {/* Honeypot: bots fill this, FormSubmit drops the submission */}
+              <input
+                type="text"
+                name="_honey"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                style={{ display: "none" }}
+              />
 
               <div>
                 <label htmlFor="name" className="text-sm font-medium text-foreground mb-1.5 block">Name</label>
